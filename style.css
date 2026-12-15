@@ -64,3 +64,31 @@ blockquote{margin:.5em 0 .75em;padding-left:1em;border-left:2px solid #525252;fo
   margin-bottom: 0.75em;
   line-height: 1.5;
 }
+
+#TwoB p, #TwoC p,
+#TwoB ul, #TwoC ul {
+  max-width: 900px;
+  margin: 0 auto 1em;
+}
+
+#TwoB h2, #TwoC h2 {
+  text-align: center;
+  font-weight: 700;
+  margin-top: 1em;
+}
+
+#TwoB ul, #TwoC ul {
+  padding-left: 2em;
+  text-align: left;
+}
+
+#TwoB ul li, #TwoC ul li,
+#TwoB ul ul li, #TwoC ul ul li {
+  text-align: left;
+  margin-bottom: 0.5em;
+  line-height: 1.5;
+}
+
+#TwoB ul ul, #TwoC ul ul {
+  margin-top: 0.5em;
+}
